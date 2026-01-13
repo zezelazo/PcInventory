@@ -37,52 +37,57 @@ public sealed class DatabaseSeeder
 
         _logger.LogInformation("Seeding database...");
 
-        await using var transaction = await _context.Database.BeginTransactionAsync(ct);
-        try
+        // Wrap the transaction in the execution strategy to support retry logic
+        var strategy = _context.Database.CreateExecutionStrategy();
+        await strategy.ExecuteAsync(async () =>
         {
-            // 1. Seed Users
-            var (adminUser, regularUser) = await SeedUsersAsync(ct);
+            await using var transaction = await _context.Database.BeginTransactionAsync(ct);
+            try
+            {
+                // 1. Seed Users
+                var (adminUser, regularUser) = await SeedUsersAsync(ct);
 
-            // 2. Seed RAMs
-            var rams = await SeedRamsAsync(ct);
+                // 2. Seed RAMs
+                var rams = await SeedRamsAsync(ct);
 
-            // 3. Seed Storages
-            var storages = await SeedStoragesAsync(ct);
+                // 3. Seed Storages
+                var storages = await SeedStoragesAsync(ct);
 
-            // 4. Seed PSUs
-            var psus = await SeedPsusAsync(ct);
+                // 4. Seed PSUs
+                var psus = await SeedPsusAsync(ct);
 
-            // 5. Seed Processors
-            var processors = await SeedProcessorsAsync(ct);
+                // 5. Seed Processors
+                var processors = await SeedProcessorsAsync(ct);
 
-            // 6. Seed GPUs
-            var gpus = await SeedGpusAsync(ct);
+                // 6. Seed GPUs
+                var gpus = await SeedGpusAsync(ct);
 
-            // 7. Seed MainBoards
-            var mainBoards = await SeedMainBoardsAsync(ct);
+                // 7. Seed MainBoards
+                var mainBoards = await SeedMainBoardsAsync(ct);
 
-            // 8. Seed MainBoardSupportedCpus
-            await SeedMainBoardSupportedCpusAsync(mainBoards, processors, ct);
+                // 8. Seed MainBoardSupportedCpus
+                await SeedMainBoardSupportedCpusAsync(mainBoards, processors, ct);
 
-            // 9. Seed MainBoardSupportedGpus
-            await SeedMainBoardSupportedGpusAsync(mainBoards, gpus, ct);
+                // 9. Seed MainBoardSupportedGpus
+                await SeedMainBoardSupportedGpusAsync(mainBoards, gpus, ct);
 
-            // 10. Seed Computers
-            await SeedComputersAsync(adminUser, regularUser, rams, storages, psus, processors, gpus, mainBoards, ct);
+                // 10. Seed Computers
+                await SeedComputersAsync(adminUser, regularUser, rams, storages, psus, processors, gpus, mainBoards, ct);
 
-            await transaction.CommitAsync(ct);
-            _logger.LogInformation("Database seeded successfully");
+                await transaction.CommitAsync(ct);
+                _logger.LogInformation("Database seeded successfully");
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Failed to seed database");
+                await transaction.RollbackAsync(ct);
+                throw;
+            }
+        });
 
-            // 11. Refresh Materialized View (outside transaction)
-            await _materializedViewService.RefreshComputersViewAsync(ct);
-            _logger.LogInformation("Materialized view refreshed");
-        }
-        catch (Exception ex)
-        {
-            _logger.LogError(ex, "Failed to seed database");
-            await transaction.RollbackAsync(ct);
-            throw;
-        }
+        // 11. Refresh Materialized View (outside transaction and execution strategy)
+        await _materializedViewService.RefreshComputersViewAsync(ct);
+        _logger.LogInformation("Materialized view refreshed");
     }
 
     private async Task<(User admin, User user)> SeedUsersAsync(CancellationToken ct)

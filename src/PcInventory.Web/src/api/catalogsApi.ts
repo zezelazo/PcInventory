@@ -30,6 +30,10 @@ function createCatalogApi<T, TCreate, TUpdate>(endpoint: string) {
     update: async (id: string, request: TUpdate): Promise<void> => {
       await axiosClient.put(`/${endpoint}/${id}`, request);
     },
+
+    delete: async (id: string): Promise<void> => {
+      await axiosClient.delete(`/${endpoint}/${id}`);
+    },
   };
 }
 

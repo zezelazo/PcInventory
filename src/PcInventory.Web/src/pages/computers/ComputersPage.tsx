@@ -3,7 +3,7 @@ import { DataTableStateEvent } from 'primereact/datatable';
 import { Button } from 'primereact/button';
 import { ComputersTable } from './components/ComputersTable';
 import { ComputerDialog } from './components/ComputerDialog';
-import { useComputersGrid, useComputerOperations } from '../../hooks/useComputers';
+import { useComputersGrid, useComputerOperations, useDeleteComputer } from '../../hooks/useComputers';
 import { useAllLookups } from '../../hooks/useLookups';
 import { useToast } from '../../hooks/useToast';
 import { computerSchema, ComputerFormData, getValidationErrors } from '../../lib/validation';
@@ -54,6 +54,7 @@ export const ComputersPage: React.FC = () => {
 
   const { data: lookups, isLoading: isLookupsLoading, isError: isLookupsError } = useAllLookups();
   const { saveComputer, isLoading: isSaving } = useComputerOperations();
+  const deleteMutation = useDeleteComputer();
 
   // Memoized values
   const computers = useMemo(() => computersData?.items ?? [], [computersData]);
@@ -136,13 +137,24 @@ export const ComputersPage: React.FC = () => {
     }
   }, [formData, editingComputer, saveComputer, hideDialog, showSuccess, showError]);
 
+  const handleDelete = useCallback(async (computer: ComputerReadDto) => {
+    try {
+      await deleteMutation.mutateAsync(computer.id);
+      showSuccess('Success', 'Computer deleted successfully');
+    } catch (error: unknown) {
+      const apiError = error as { response?: { data?: { error?: string } } };
+      const message = apiError.response?.data?.error || 'Failed to delete computer';
+      showError('Error', message);
+    }
+  }, [deleteMutation, showSuccess, showError]);
+
   // Show error if lookups failed to load
   if (isLookupsError) {
     showError('Error', ERROR_MESSAGES.LOAD_FAILED);
   }
 
   return (
-    <div>
+    <div className="fade-in">
       <div className="flex justify-content-between align-items-center mb-4">
         <h1 className="m-0">Computers</h1>
         <Button label="New Computer" icon="pi pi-plus" onClick={openNew} />
@@ -156,6 +168,7 @@ export const ComputersPage: React.FC = () => {
         onPage={handlePage}
         onSort={handleSort}
         onEdit={openEdit}
+        onDelete={handleDelete}
       />
 
       <ComputerDialog

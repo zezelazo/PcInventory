@@ -48,6 +48,19 @@ export function useUpdateComputer() {
   });
 }
 
+// Hook for deleting a computer
+export function useDeleteComputer() {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: (id: string) => computersApi.delete(id),
+    onSuccess: () => {
+      // Invalidate computers grid to refetch
+      queryClient.invalidateQueries({ queryKey: [QUERY_KEYS.COMPUTERS] });
+    },
+  });
+}
+
 // Combined hook for computer form operations
 export function useComputerOperations() {
   const createMutation = useCreateComputer();

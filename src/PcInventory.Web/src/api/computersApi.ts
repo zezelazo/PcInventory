@@ -33,4 +33,8 @@ export const computersApi = {
   update: async (id: string, request: UpdateComputerRequest): Promise<void> => {
     await axiosClient.put(`/computers/${id}`, request);
   },
+
+  delete: async (id: string): Promise<void> => {
+    await axiosClient.delete(`/computers/${id}`);
+  },
 };

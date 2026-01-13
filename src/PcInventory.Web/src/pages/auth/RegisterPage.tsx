@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Card } from 'primereact/card';
 import { InputText } from 'primereact/inputtext';
 import { Password } from 'primereact/password';
 import { Button } from 'primereact/button';
@@ -51,12 +50,20 @@ export const RegisterPage: React.FC = () => {
   };
 
   return (
-    <div className="flex justify-content-center align-items-center min-h-screen bg-gray-100">
-      <Card title="Register" className="w-full md:w-25rem">
+    <div className="login-container">
+      <div className="login-card fade-in">
+        <div className="login-header">
+          <div className="login-logo">
+            <i className="pi pi-user-plus"></i>
+          </div>
+          <h1>Create Account</h1>
+          <p>Register to start managing your inventory</p>
+        </div>
+
         <form onSubmit={handleSubmit} className="flex flex-column gap-3">
           {error && <Message severity="error" text={error} className="w-full" />}
-          
-          <div className="flex flex-column gap-2">
+
+          <div className="field">
             <label htmlFor="email">Email</label>
             <InputText
               id="email"
@@ -69,7 +76,7 @@ export const RegisterPage: React.FC = () => {
             />
           </div>
 
-          <div className="flex flex-column gap-2">
+          <div className="field">
             <label htmlFor="password">Password</label>
             <Password
               id="password"
@@ -80,10 +87,13 @@ export const RegisterPage: React.FC = () => {
               required
               className="w-full"
               inputClassName="w-full"
+              pt={{
+                input: { style: { width: '100%' } }
+              }}
             />
           </div>
 
-          <div className="flex flex-column gap-2">
+          <div className="field">
             <label htmlFor="confirmPassword">Confirm Password</label>
             <Password
               id="confirmPassword"
@@ -95,10 +105,13 @@ export const RegisterPage: React.FC = () => {
               required
               className="w-full"
               inputClassName="w-full"
+              pt={{
+                input: { style: { width: '100%' } }
+              }}
             />
           </div>
 
-          <div className="flex flex-column gap-2">
+          <div className="field">
             <label htmlFor="role">Role</label>
             <Dropdown
               id="role"
@@ -111,18 +124,18 @@ export const RegisterPage: React.FC = () => {
 
           <Button
             type="submit"
-            label="Register"
+            label="Create Account"
             icon="pi pi-user-plus"
             loading={loading}
             className="w-full"
           />
 
-          <div className="text-center">
-            <span>Already have an account? </span>
-            <Link to="/login" className="text-primary font-medium">Login</Link>
+          <div className="text-center" style={{ marginTop: '0.5rem' }}>
+            <span style={{ color: '#6b7280' }}>Already have an account? </span>
+            <Link to="/login" className="text-primary font-medium">Sign In</Link>
           </div>
         </form>
-      </Card>
+      </div>
     </div>
   );
 };

@@ -41,55 +41,13 @@ export const AppRoutes: React.FC = () => {
         >
           <Route path={ROUTES.COMPUTERS} element={<ComputersPage />} />
 
-          {/* Catalog routes - Admin only */}
-          <Route
-            path={ROUTES.CATALOGS.RAMS}
-            element={
-              <ProtectedRoute requireAdmin>
-                <RamsPage />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path={ROUTES.CATALOGS.GPUS}
-            element={
-              <ProtectedRoute requireAdmin>
-                <GpusPage />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path={ROUTES.CATALOGS.PROCESSORS}
-            element={
-              <ProtectedRoute requireAdmin>
-                <ProcessorsPage />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path={ROUTES.CATALOGS.STORAGES}
-            element={
-              <ProtectedRoute requireAdmin>
-                <StoragesPage />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path={ROUTES.CATALOGS.PSUS}
-            element={
-              <ProtectedRoute requireAdmin>
-                <PsusPage />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path={ROUTES.CATALOGS.MAINBOARDS}
-            element={
-              <ProtectedRoute requireAdmin>
-                <MainBoardsPage />
-              </ProtectedRoute>
-            }
-          />
+          {/* Catalog routes */}
+          <Route path={ROUTES.CATALOGS.RAMS} element={<RamsPage />} />
+          <Route path={ROUTES.CATALOGS.GPUS} element={<GpusPage />} />
+          <Route path={ROUTES.CATALOGS.PROCESSORS} element={<ProcessorsPage />} />
+          <Route path={ROUTES.CATALOGS.STORAGES} element={<StoragesPage />} />
+          <Route path={ROUTES.CATALOGS.PSUS} element={<PsusPage />} />
+          <Route path={ROUTES.CATALOGS.MAINBOARDS} element={<MainBoardsPage />} />
         </Route>
 
         {/* Default redirect */}
