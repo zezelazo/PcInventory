@@ -10,6 +10,7 @@ using PcInventory.Application.DependencyInjection;
 using PcInventory.Domain.Constants;
 using PcInventory.Infrastructure.DependencyInjection;
 using PcInventory.Infrastructure.Options;
+using PcInventory.Infrastructure.Persistence;
 using Serilog;
 using Serilog.Events;
 
@@ -178,6 +179,14 @@ builder.Services.AddCors(options =>
 });
 
     var app = builder.Build();
+
+    // Seed database only when --seed argument is passed
+    if (args.Contains("--seed"))
+    {
+        using var scope = app.Services.CreateScope();
+        var seeder = scope.ServiceProvider.GetRequiredService<DatabaseSeeder>();
+        await seeder.SeedAsync();
+    }
 
     // Serilog request logging
     app.UseSerilogRequestLogging(options =>
