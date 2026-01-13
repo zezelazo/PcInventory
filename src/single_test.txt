@@ -1,0 +1,297 @@
+Build started 1/11/2026 9:27:06 PM.
+     1>Project "C:\code\itest\src\PcInventory.sln" on node 1 (Restore target(s)).
+     1>ValidateSolutionConfiguration:
+         Building solution configuration "Debug|Any CPU".
+       _GetAllRestoreProjectPathItems:
+         Determining projects to restore...
+     1>Project "C:\code\itest\src\PcInventory.sln" (1) is building "C:\code\itest\src\PcInventory.Infrastructure\PcInventory.Infrastructure.csproj" (5:7) on node 5 (_GenerateProjectRestoreGraph target(s)).
+     5>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+     1>Project "C:\code\itest\src\PcInventory.sln" (1) is building "C:\code\itest\src\PcInventory.Application\PcInventory.Application.csproj" (4:8) on node 3 (_GenerateProjectRestoreGraph target(s)).
+     4>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+     5>AddPrunePackageReferences:
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     1>Project "C:\code\itest\src\PcInventory.sln" (1) is building "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:5) on node 4 (_GenerateProjectRestoreGraph target(s)).
+     3>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+     4>AddPrunePackageReferences:
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     5>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref
+     1>Project "C:\code\itest\src\PcInventory.sln" (1) is building "C:\code\itest\src\PcInventory.API\PcInventory.API.csproj" (6:6) on node 2 (_GenerateProjectRestoreGraph target(s)).
+     6>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+     4>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref
+     3>AddPrunePackageReferences:
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     6>AddPrunePackageReferences:
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     5>AddPrunePackageReferences:
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1
+     4>AddPrunePackageReferences:
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1
+     3>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1
+     4>AddPrunePackageReferences:
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     5>AddPrunePackageReferences:
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     6>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref
+     3>AddPrunePackageReferences:
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     5>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+     6>AddPrunePackageReferences:
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1
+     5>AddPrunePackageReferences:
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     6>AddPrunePackageReferences:
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     5>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.AspNetCore.App.Ref
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.AspNetCore.App.Ref\10.0.1
+     6>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     5>AddPrunePackageReferences:
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.AspNetCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     6>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.AspNetCore.App.Ref
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.AspNetCore.App.Ref\10.0.1
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.AspNetCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     1>Project "C:\code\itest\src\PcInventory.sln" (1) is building "C:\code\itest\src\PcInventory.Domain\PcInventory.Domain.csproj" (2:8) on node 1 (_GenerateProjectRestoreGraph target(s)).
+     2>AddPrunePackageReferences:
+         Loading prune package data from PrunePackageData folder
+         Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+     4>Done Building Project "C:\code\itest\src\PcInventory.Application\PcInventory.Application.csproj" (_GenerateProjectRestoreGraph target(s)).
+     3>Done Building Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (_GenerateProjectRestoreGraph target(s)).
+     2>AddPrunePackageReferences:
+         Looking for targeting packs in C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref
+         Pack directories found: C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1
+     5>Done Building Project "C:\code\itest\src\PcInventory.Infrastructure\PcInventory.Infrastructure.csproj" (_GenerateProjectRestoreGraph target(s)).
+     6>Done Building Project "C:\code\itest\src\PcInventory.API\PcInventory.API.csproj" (_GenerateProjectRestoreGraph target(s)).
+     2>AddPrunePackageReferences:
+         Found package overrides file C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.1\data\PackageOverrides.txt
+     2>Done Building Project "C:\code\itest\src\PcInventory.Domain\PcInventory.Domain.csproj" (_GenerateProjectRestoreGraph target(s)).
+     1>Restore:
+         X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+         X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+         Assets file has not changed. Skipping assets file writing. Path: C:\code\itest\src\PcInventory.Domain\obj\project.assets.json
+         Assets file has not changed. Skipping assets file writing. Path: C:\code\itest\src\PcInventory.API\obj\project.assets.json
+         Assets file has not changed. Skipping assets file writing. Path: C:\code\itest\src\PcInventory.Application\obj\project.assets.json
+         Assets file has not changed. Skipping assets file writing. Path: C:\code\itest\src\PcInventory.Infrastructure\obj\project.assets.json
+         Restored C:\code\itest\src\PcInventory.Infrastructure\PcInventory.Infrastructure.csproj (in 66 ms).
+         Restored C:\code\itest\src\PcInventory.API\PcInventory.API.csproj (in 66 ms).
+         Restored C:\code\itest\src\PcInventory.Domain\PcInventory.Domain.csproj (in 65 ms).
+         Restored C:\code\itest\src\PcInventory.Application\PcInventory.Application.csproj (in 65 ms).
+     1>C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj : warning NU1603: PcInventory.Tests depends on Microsoft.EntityFrameworkCore.InMemory (>= 10.0.0-preview.1.25081.2) but Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.1.25081.2 was not found. Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.2.25163.8 was resolved instead. [C:\code\itest\src\PcInventory.sln]
+         Assets file has not changed. Skipping assets file writing. Path: C:\code\itest\src\PcInventory.Tests\obj\project.assets.json
+         Restored C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj (in 92 ms).
+         
+         NuGet Config files used:
+             C:\Users\zlazo\AppData\Roaming\NuGet\NuGet.Config
+             C:\Program Files (x86)\NuGet\Config\Microsoft.VisualStudio.FallbackLocation.config
+             C:\Program Files (x86)\NuGet\Config\Microsoft.VisualStudio.Offline.config
+         
+         Feeds used:
+             https://api.nuget.org/v3/index.json
+             C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
+             C:\Program Files\dotnet\library-packs
+         All projects are up-to-date for restore.
+     1>Done Building Project "C:\code\itest\src\PcInventory.sln" (Restore target(s)).
+   1:2>Project "C:\code\itest\src\PcInventory.sln" on node 1 (VSTest target(s)).
+     1>ValidateSolutionConfiguration:
+         Building solution configuration "Debug|Any CPU".
+   1:2>Project "C:\code\itest\src\PcInventory.sln" (1:2) is building "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:6) on node 4 (VSTest target(s)).
+     3>BuildProject:
+         Build started, please wait...
+   3:6>Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:6) is building "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:7) on node 4 (default targets).
+     3>C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj : warning NU1603: PcInventory.Tests depends on Microsoft.EntityFrameworkCore.InMemory (>= 10.0.0-preview.1.25081.2) but Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.1.25081.2 was not found. Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.2.25163.8 was resolved instead.
+   3:7>Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:7) is building "C:\code\itest\src\PcInventory.Domain\PcInventory.Domain.csproj" (2:11) on node 1 (default targets).
+     2>GenerateTargetFrameworkMonikerAttribute:
+       Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+       CoreGenerateAssemblyInfo:
+       Skipping target "CoreGenerateAssemblyInfo" because all output files are up-to-date with respect to the input files.
+       _GenerateSourceLinkFile:
+         Source Link is empty, file 'obj\Debug\net10.0\PcInventory.Domain.sourcelink.json' does not exist.
+       CoreCompile:
+       Skipping target "CoreCompile" because all output files are up-to-date with respect to the input files.
+       GenerateBuildDependencyFile:
+       Skipping target "GenerateBuildDependencyFile" because all output files are up-to-date with respect to the input files.
+       CopyFilesToOutputDirectory:
+         PcInventory.Domain -> C:\code\itest\src\PcInventory.Domain\bin\Debug\net10.0\PcInventory.Domain.dll
+     2>Done Building Project "C:\code\itest\src\PcInventory.Domain\PcInventory.Domain.csproj" (default targets).
+   3:7>Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:7) is building "C:\code\itest\src\PcInventory.Application\PcInventory.Application.csproj" (4:11) on node 3 (default targets).
+     4>GenerateTargetFrameworkMonikerAttribute:
+       Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+       CoreGenerateAssemblyInfo:
+       Skipping target "CoreGenerateAssemblyInfo" because all output files are up-to-date with respect to the input files.
+       _GenerateSourceLinkFile:
+         Source Link is empty, file 'obj\Debug\net10.0\PcInventory.Application.sourcelink.json' does not exist.
+       CoreCompile:
+       Skipping target "CoreCompile" because all output files are up-to-date with respect to the input files.
+       GenerateBuildDependencyFile:
+       Skipping target "GenerateBuildDependencyFile" because all output files are up-to-date with respect to the input files.
+       CopyFilesToOutputDirectory:
+         PcInventory.Application -> C:\code\itest\src\PcInventory.Application\bin\Debug\net10.0\PcInventory.Application.dll
+     4>Done Building Project "C:\code\itest\src\PcInventory.Application\PcInventory.Application.csproj" (default targets).
+   3:7>Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:7) is building "C:\code\itest\src\PcInventory.Infrastructure\PcInventory.Infrastructure.csproj" (5:10) on node 5 (default targets).
+     5>GenerateTargetFrameworkMonikerAttribute:
+       Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+       CoreGenerateAssemblyInfo:
+       Skipping target "CoreGenerateAssemblyInfo" because all output files are up-to-date with respect to the input files.
+       _GenerateSourceLinkFile:
+         Source Link is empty, file 'obj\Debug\net10.0\PcInventory.Infrastructure.sourcelink.json' does not exist.
+       CoreCompile:
+       Skipping target "CoreCompile" because all output files are up-to-date with respect to the input files.
+       _CopyOutOfDateSourceItemsToOutputDirectory:
+       Skipping target "_CopyOutOfDateSourceItemsToOutputDirectory" because all output files are up-to-date with respect to the input files.
+       GenerateBuildDependencyFile:
+       Skipping target "GenerateBuildDependencyFile" because all output files are up-to-date with respect to the input files.
+       GenerateBuildRuntimeConfigurationFiles:
+       Skipping target "GenerateBuildRuntimeConfigurationFiles" because all output files are up-to-date with respect to the input files.
+       CopyFilesToOutputDirectory:
+         PcInventory.Infrastructure -> C:\code\itest\src\PcInventory.Infrastructure\bin\Debug\net10.0\PcInventory.Infrastructure.dll
+     5>Done Building Project "C:\code\itest\src\PcInventory.Infrastructure\PcInventory.Infrastructure.csproj" (default targets).
+   3:7>Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (3:7) is building "C:\code\itest\src\PcInventory.API\PcInventory.API.csproj" (6:9) on node 2 (default targets).
+     6>GenerateTargetFrameworkMonikerAttribute:
+       Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+       CoreGenerateAssemblyInfo:
+       Skipping target "CoreGenerateAssemblyInfo" because all output files are up-to-date with respect to the input files.
+       _DiscoverMvcApplicationParts:
+       Skipping target "_DiscoverMvcApplicationParts" because all output files are up-to-date with respect to the input files.
+       _GenerateSourceLinkFile:
+         Source Link is empty, file 'obj\Debug\net10.0\PcInventory.API.sourcelink.json' does not exist.
+       CoreCompile:
+       Skipping target "CoreCompile" because all output files are up-to-date with respect to the input files.
+       _CreateAppHost:
+       Skipping target "_CreateAppHost" because all output files are up-to-date with respect to the input files.
+       _ProcessScopedCssFiles:
+       Skipping target "_ProcessScopedCssFiles" because it has no outputs.
+       _ProcessScopedCssFiles:
+       Skipping target "_ProcessScopedCssFiles" because it has no outputs.
+       _BuildCopyStaticWebAssetsPreserveNewest:
+       Skipping target "_BuildCopyStaticWebAssetsPreserveNewest" because it has no outputs.
+       _CopyOutOfDateSourceItemsToOutputDirectory:
+       Skipping target "_CopyOutOfDateSourceItemsToOutputDirectory" because all output files are up-to-date with respect to the input files.
+       GenerateBuildDependencyFile:
+       Skipping target "GenerateBuildDependencyFile" because all output files are up-to-date with respect to the input files.
+       GenerateBuildRuntimeConfigurationFiles:
+       Skipping target "GenerateBuildRuntimeConfigurationFiles" because all output files are up-to-date with respect to the input files.
+       CopyFilesToOutputDirectory:
+         PcInventory.API -> C:\code\itest\src\PcInventory.API\bin\Debug\net10.0\PcInventory.API.dll
+     6>Done Building Project "C:\code\itest\src\PcInventory.API\PcInventory.API.csproj" (default targets).
+     3>GenerateTargetFrameworkMonikerAttribute:
+       Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+       CoreGenerateAssemblyInfo:
+       Skipping target "CoreGenerateAssemblyInfo" because all output files are up-to-date with respect to the input files.
+       _GenerateSourceLinkFile:
+         Source Link is empty, file 'obj\Debug\net10.0\PcInventory.Tests.sourcelink.json' does not exist.
+       CoreCompile:
+       Skipping target "CoreCompile" because all output files are up-to-date with respect to the input files.
+       _CopyOutOfDateSourceItemsToOutputDirectory:
+       Building target "_CopyOutOfDateSourceItemsToOutputDirectory" partially, because some output files are out of date with respect to their input files.
+         Copying file from "C:\code\itest\src\PcInventory.Tests\obj\Debug\net10.0\MvcTestingAppManifest.json" to "C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\MvcTestingAppManifest.json".
+       GenerateBuildDependencyFile:
+       Skipping target "GenerateBuildDependencyFile" because all output files are up-to-date with respect to the input files.
+       GenerateBuildRuntimeConfigurationFiles:
+       Skipping target "GenerateBuildRuntimeConfigurationFiles" because all output files are up-to-date with respect to the input files.
+       CopyFilesToOutputDirectory:
+         PcInventory.Tests -> C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Tests.dll
+       _MvcCopyDependencyFiles:
+         Copying file from "C:\code\itest\src\PcInventory.API\bin\Debug\net10.0\PcInventory.API.deps.json" to "C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.API.deps.json".
+         Copying file from "C:\code\itest\src\PcInventory.Application\bin\Debug\net10.0\PcInventory.Application.deps.json" to "C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Application.deps.json".
+         Copying file from "C:\code\itest\src\PcInventory.Domain\bin\Debug\net10.0\PcInventory.Domain.deps.json" to "C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Domain.deps.json".
+         Copying file from "C:\code\itest\src\PcInventory.Infrastructure\bin\Debug\net10.0\PcInventory.Infrastructure.deps.json" to "C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Infrastructure.deps.json".
+     3>Done Building Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (default targets).
+     3>BuildProject:
+         Build completed.
+         
+Test run for C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.0.2+dd36e86129 (64-bit .NET 10.0.1)
+[xUnit.net 00:00:00.15]   Discovering: PcInventory.Tests
+[xUnit.net 00:00:00.20]   Discovered:  PcInventory.Tests
+[xUnit.net 00:00:00.22]   Starting:    PcInventory.Tests
+[xUnit.net 00:00:00.50]       System.MissingMethodException : Method not found: 'System.String Microsoft.EntityFrameworkCore.Diagnostics.AbstractionsStrings.ArgumentIsEmpty(System.Object)'.
+[xUnit.net 00:00:00.50]       Stack Trace:
+[xUnit.net 00:00:00.51]            at Microsoft.EntityFrameworkCore.Utilities.Check.NotEmpty(String value, String parameterName)
+[xUnit.net 00:00:00.51]            at Microsoft.EntityFrameworkCore.Utilities.Check.NotEmpty(String value, String parameterName)
+[xUnit.net 00:00:00.51]            at Microsoft.EntityFrameworkCore.InMemoryDbContextOptionsExtensions.UseInMemoryDatabase(DbContextOptionsBuilder optionsBuilder, String databaseName, InMemoryDatabaseRoot databaseRoot, Action`1 inMemoryOptionsAction)
+[xUnit.net 00:00:00.51]            at Microsoft.EntityFrameworkCore.InMemoryDbContextOptionsExtensions.UseInMemoryDatabase(DbContextOptionsBuilder optionsBuilder, String databaseName, Action`1 inMemoryOptionsAction)
+[xUnit.net 00:00:00.51]         C:\code\itest\src\PcInventory.Tests\Integration\TestWebApplicationFactory.cs(30,0): at PcInventory.Tests.Integration.TestWebApplicationFactory.<>c.<ConfigureWebHost>b__0_1(DbContextOptionsBuilder options)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+[xUnit.net 00:00:00.51]            at Microsoft.EntityFrameworkCore.Infrastructure.Internal.DbContextOptionsConfiguration`1.Configure(IServiceProvider serviceProvider, DbContextOptionsBuilder optionsBuilder)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+[xUnit.net 00:00:00.51]            at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+[xUnit.net 00:00:00.51]         C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs(51,0): at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Create_WithValidData_ShouldReturn201()
+[xUnit.net 00:00:00.51]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.52]   Finished:    PcInventory.Tests
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Create_WithValidData_ShouldReturn201 [247 ms]
+  Error Message:
+   System.MissingMethodException : Method not found: 'System.String Microsoft.EntityFrameworkCore.Diagnostics.AbstractionsStrings.ArgumentIsEmpty(System.Object)'.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.Utilities.Check.NotEmpty(String value, String parameterName)
+   at Microsoft.EntityFrameworkCore.Utilities.Check.NotEmpty(String value, String parameterName)
+   at Microsoft.EntityFrameworkCore.InMemoryDbContextOptionsExtensions.UseInMemoryDatabase(DbContextOptionsBuilder optionsBuilder, String databaseName, InMemoryDatabaseRoot databaseRoot, Action`1 inMemoryOptionsAction)
+   at Microsoft.EntityFrameworkCore.InMemoryDbContextOptionsExtensions.UseInMemoryDatabase(DbContextOptionsBuilder optionsBuilder, String databaseName, Action`1 inMemoryOptionsAction)
+   at PcInventory.Tests.Integration.TestWebApplicationFactory.<>c.<ConfigureWebHost>b__0_1(DbContextOptionsBuilder options) in C:\code\itest\src\PcInventory.Tests\Integration\TestWebApplicationFactory.cs:line 30
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.DbContextOptionsConfiguration`1.Configure(IServiceProvider serviceProvider, DbContextOptionsBuilder optionsBuilder)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Create_WithValidData_ShouldReturn201() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 51
+--- End of stack trace from previous location ---
+
+Total tests: 1
+     Failed: 1
+ Total time: 1.2524 Seconds
+       _VSTestConsole:
+         MSB4181: The "VSTestTask" task returned false but did not log an error.
+     3>Done Building Project "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (VSTest target(s)) -- FAILED.
+     1>Done Building Project "C:\code\itest\src\PcInventory.sln" (VSTest target(s)) -- FAILED.
+
+Build FAILED.
+
+       "C:\code\itest\src\PcInventory.sln" (Restore target) (1) ->
+       (Restore target) -> 
+         C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj : warning NU1603: PcInventory.Tests depends on Microsoft.EntityFrameworkCore.InMemory (>= 10.0.0-preview.1.25081.2) but Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.1.25081.2 was not found. Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.2.25163.8 was resolved instead. [C:\code\itest\src\PcInventory.sln]
+
+
+       "C:\code\itest\src\PcInventory.sln" (VSTest target) (1:2) ->
+       "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (VSTest target) (3:6) ->
+       "C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj" (default target) (3:7) ->
+       (ResolvePackageAssets target) -> 
+         C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj : warning NU1603: PcInventory.Tests depends on Microsoft.EntityFrameworkCore.InMemory (>= 10.0.0-preview.1.25081.2) but Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.1.25081.2 was not found. Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.2.25163.8 was resolved instead.
+
+    2 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.68

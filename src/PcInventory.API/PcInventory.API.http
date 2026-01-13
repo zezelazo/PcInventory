@@ -1,0 +1,291 @@
+@PcInventory.API_HostAddress = http://localhost:5121
+@token = {{TOKEN}}
+@computerId = {{COMPUTER_ID}}
+@ramId = {{RAM_ID}}
+@storageId = {{STORAGE_ID}}
+@mainBoardId = {{MAINBOARD_ID}}
+@gpuId = {{GPU_ID}}
+@psuId = {{PSU_ID}}
+@processorId = {{PROCESSOR_ID}}
+
+### Auth - Register
+POST {{PcInventory.API_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "admin@test.com",
+  "password": "Admin123$",
+  "role": "Admin"
+}
+
+### Auth - Login
+POST {{PcInventory.API_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@test.com",
+  "password": "Admin123$"
+}
+
+### Computers - Search
+GET {{PcInventory.API_HostAddress}}/api/computers?page=1&pageSize=10
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Computers - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/computers/{{computerId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Computers - Create
+POST {{PcInventory.API_HostAddress}}/api/computers
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "ramId": "{{ramId}}",
+  "storageId": "{{storageId}}",
+  "mainBoardId": "{{mainBoardId}}",
+  "gpuId": "{{gpuId}}",
+  "psuId": "{{psuId}}",
+  "processorId": "{{processorId}}",
+  "weightValue": 2.5,
+  "weightUnit": "kg"
+}
+
+### Computers - Update (owner or admin)
+PUT {{PcInventory.API_HostAddress}}/api/computers/{{computerId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "ramId": "{{ramId}}",
+  "storageId": "{{storageId}}",
+  "mainBoardId": "{{mainBoardId}}",
+  "gpuId": "{{gpuId}}",
+  "psuId": "{{psuId}}",
+  "processorId": "{{processorId}}",
+  "weightValue": 3.0,
+  "weightUnit": "kg"
+}
+
+### Lookups - GPUs
+GET {{PcInventory.API_HostAddress}}/api/lookups/gpus?take=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Lookups - Processors
+GET {{PcInventory.API_HostAddress}}/api/lookups/processors?take=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Lookups - MainBoards
+GET {{PcInventory.API_HostAddress}}/api/lookups/mainboards?take=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Lookups - Storages
+GET {{PcInventory.API_HostAddress}}/api/lookups/storages?take=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Lookups - PSUs
+GET {{PcInventory.API_HostAddress}}/api/lookups/psus?take=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Rams - List
+GET {{PcInventory.API_HostAddress}}/api/rams?page=1&pageSize=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Rams - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/rams/{{ramId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Rams - Create (Admin)
+POST {{PcInventory.API_HostAddress}}/api/rams
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "capacity": 16,
+  "unit": "GB"
+}
+
+### Rams - Update (Admin)
+PUT {{PcInventory.API_HostAddress}}/api/rams/{{ramId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "capacity": 32,
+  "unit": "GB"
+}
+
+### Gpus - List
+GET {{PcInventory.API_HostAddress}}/api/gpus?page=1&pageSize=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Gpus - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/gpus/{{gpuId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Gpus - Create (Admin)
+POST {{PcInventory.API_HostAddress}}/api/gpus
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "brand": "NVIDIA",
+  "model": "RTX 4060",
+  "memoryGb": 16,
+  "family": "Ada"
+}
+
+### Gpus - Update (Admin)
+PUT {{PcInventory.API_HostAddress}}/api/gpus/{{gpuId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "brand": "NVIDIA",
+  "model": "RTX 4060 Ti",
+  "memoryGb": 16,
+  "family": "Ada"
+}
+
+### Storages - List
+GET {{PcInventory.API_HostAddress}}/api/storages?page=1&pageSize=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Storages - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/storages/{{storageId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Storages - Create (Admin)
+POST {{PcInventory.API_HostAddress}}/api/storages
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "type": "SSD",
+  "capacityValue": 1024,
+  "capacityUnit": "GB"
+}
+
+### Storages - Update (Admin)
+PUT {{PcInventory.API_HostAddress}}/api/storages/{{storageId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "type": "SSD",
+  "capacityValue": 2048,
+  "capacityUnit": "GB"
+}
+
+### Processors - List
+GET {{PcInventory.API_HostAddress}}/api/processors?page=1&pageSize=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Processors - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/processors/{{processorId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Processors - Create (Admin)
+POST {{PcInventory.API_HostAddress}}/api/processors
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "brand": "AMD",
+  "model": "Ryzen 7 7800X3D",
+  "family": "Ryzen",
+  "speed": "4.2GHz"
+}
+
+### Processors - Update (Admin)
+PUT {{PcInventory.API_HostAddress}}/api/processors/{{processorId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "brand": "AMD",
+  "model": "Ryzen 7 7800X3D",
+  "family": "Ryzen",
+  "speed": "4.5GHz"
+}
+
+### Psus - List
+GET {{PcInventory.API_HostAddress}}/api/psus?page=1&pageSize=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Psus - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/psus/{{psuId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Psus - Create (Admin)
+POST {{PcInventory.API_HostAddress}}/api/psus
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "wattage": 750
+}
+
+### Psus - Update (Admin)
+PUT {{PcInventory.API_HostAddress}}/api/psus/{{psuId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "wattage": 850
+}
+
+### MainBoards - List
+GET {{PcInventory.API_HostAddress}}/api/mainboards?page=1&pageSize=50
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### MainBoards - Get by Id
+GET {{PcInventory.API_HostAddress}}/api/mainboards/{{mainBoardId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### MainBoards - Create (Admin)
+POST {{PcInventory.API_HostAddress}}/api/mainboards
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "brand": "MSI",
+  "model": "B650 Tomahawk",
+  "usb2Count": 4,
+  "usb3Count": 4,
+  "usbCCount": 2,
+  "maxRamGb": 128
+}
+
+### MainBoards - Update (Admin)
+PUT {{PcInventory.API_HostAddress}}/api/mainboards/{{mainBoardId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "brand": "MSI",
+  "model": "B650 Tomahawk Max",
+  "usb2Count": 4,
+  "usb3Count": 6,
+  "usbCCount": 2,
+  "maxRamGb": 128
+}

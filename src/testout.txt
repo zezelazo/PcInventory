@@ -1,0 +1,390 @@
+  Determining projects to restore...
+C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj : warning NU1603: PcInventory.Tests depends on Microsoft.EntityFrameworkCore.InMemory (>= 10.0.0-preview.1.25081.2) but Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.1.25081.2 was not found. Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.2.25163.8 was resolved instead. [C:\code\itest\src\PcInventory.sln]
+  All projects are up-to-date for restore.
+C:\code\itest\src\PcInventory.Tests\PcInventory.Tests.csproj : warning NU1603: PcInventory.Tests depends on Microsoft.EntityFrameworkCore.InMemory (>= 10.0.0-preview.1.25081.2) but Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.1.25081.2 was not found. Microsoft.EntityFrameworkCore.InMemory 10.0.0-preview.2.25163.8 was resolved instead.
+  PcInventory.Domain -> C:\code\itest\src\PcInventory.Domain\bin\Debug\net10.0\PcInventory.Domain.dll
+  PcInventory.Application -> C:\code\itest\src\PcInventory.Application\bin\Debug\net10.0\PcInventory.Application.dll
+  PcInventory.Infrastructure -> C:\code\itest\src\PcInventory.Infrastructure\bin\Debug\net10.0\PcInventory.Infrastructure.dll
+  PcInventory.API -> C:\code\itest\src\PcInventory.API\bin\Debug\net10.0\PcInventory.API.dll
+  PcInventory.Tests -> C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Tests.dll
+Test run for C:\code\itest\src\PcInventory.Tests\bin\Debug\net10.0\PcInventory.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetGpus_WithTakeParameter_ShouldReturn200 [483 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetGpus_WithTakeParameter_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 111
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.AuthControllerTests.Register_WithDuplicateEmail_ShouldReturn409 [29 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Conflict {value: 409}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.AuthControllerTests.Register_WithDuplicateEmail_ShouldReturn409() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\AuthControllerTests.cs:line 74
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Grid_WithAuth_ShouldReturn200 [482 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Grid_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 181
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.Create_AsAdmin_ShouldReturn201 [482 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Created {value: 201}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.Create_AsAdmin_ShouldReturn201() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 91
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.Update_AsAdmin_ShouldReturn204 [4 ms]
+  Error Message:
+   System.InvalidOperationException : No service for type 'PcInventory.Infrastructure.Interceptors.AuditSaveChangesInterceptor' has been registered.
+  Stack Trace:
+     at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Infrastructure.DependencyInjection.InfrastructureServiceCollectionExtensions.<>c__DisplayClass0_0.<AddInfrastructure>b__0(IServiceProvider sp, DbContextOptionsBuilder options) in C:\code\itest\src\PcInventory.Infrastructure\DependencyInjection\InfrastructureServiceCollectionExtensions.cs:line 36
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.DbContextOptionsConfiguration`1.Configure(IServiceProvider serviceProvider, DbContextOptionsBuilder optionsBuilder)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.Update_AsAdmin_ShouldReturn204() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 117
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.AuthControllerTests.Register_WithValidRequest_ShouldReturn200AndToken [7 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.AuthControllerTests.Register_WithValidRequest_ShouldReturn200AndToken() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\AuthControllerTests.cs:line 30
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Search_WithoutAuth_ShouldReturn401 [9 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Unauthorized {value: 401}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Search_WithoutAuth_ShouldReturn401() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 26
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetGpus_WithoutAuth_ShouldReturn401 [9 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Unauthorized {value: 401}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetGpus_WithoutAuth_ShouldReturn401() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 20
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetAll_WithoutAuth_ShouldReturn401 [9 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Unauthorized {value: 401}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetAll_WithoutAuth_ShouldReturn401() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 25
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetPsus_WithAuth_ShouldReturn200 [11 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetPsus_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 85
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.Update_AsUser_ShouldReturn403 [8 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Forbidden {value: 403}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.Update_AsUser_ShouldReturn403() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 142
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.AuthControllerTests.Login_WithValidCredentials_ShouldReturn200AndToken [16 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.AuthControllerTests.Login_WithValidCredentials_ShouldReturn200AndToken() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\AuthControllerTests.cs:line 100
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetProcessors_WithAuth_ShouldReturn200 [4 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetProcessors_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 46
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.Create_AsUser_ShouldReturn403 [4 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Forbidden {value: 403}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.Create_AsUser_ShouldReturn403() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 106
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.AuthControllerTests.Login_WithInvalidCredentials_ShouldReturn401 [3 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.Unauthorized {value: 401}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.AuthControllerTests.Login_WithInvalidCredentials_ShouldReturn401() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\AuthControllerTests.cs:line 120
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetRams_WithAuth_ShouldReturn200 [4 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetRams_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 98
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.GetById_WithExistingComputer_ShouldReturn200 [3 ms]
+  Error Message:
+   System.InvalidOperationException : No service for type 'PcInventory.Infrastructure.Interceptors.AuditSaveChangesInterceptor' has been registered.
+  Stack Trace:
+     at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Infrastructure.DependencyInjection.InfrastructureServiceCollectionExtensions.<>c__DisplayClass0_0.<AddInfrastructure>b__0(IServiceProvider sp, DbContextOptionsBuilder options) in C:\code\itest\src\PcInventory.Infrastructure\DependencyInjection\InfrastructureServiceCollectionExtensions.cs:line 36
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.DbContextOptionsConfiguration`1.Configure(IServiceProvider serviceProvider, DbContextOptionsBuilder optionsBuilder)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.GetById_WithExistingComputer_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 122
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetById_WithNonExistingId_ShouldReturn404 [5 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.NotFound {value: 404}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetById_WithNonExistingId_ShouldReturn404() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 77
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetStorages_WithAuth_ShouldReturn200 [5 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetStorages_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 72
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetById_WithExistingId_ShouldReturn200 [2 ms]
+  Error Message:
+   System.InvalidOperationException : No service for type 'PcInventory.Infrastructure.Interceptors.AuditSaveChangesInterceptor' has been registered.
+  Stack Trace:
+     at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Infrastructure.DependencyInjection.InfrastructureServiceCollectionExtensions.<>c__DisplayClass0_0.<AddInfrastructure>b__0(IServiceProvider sp, DbContextOptionsBuilder options) in C:\code\itest\src\PcInventory.Infrastructure\DependencyInjection\InfrastructureServiceCollectionExtensions.cs:line 36
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.DbContextOptionsConfiguration`1.Configure(IServiceProvider serviceProvider, DbContextOptionsBuilder optionsBuilder)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetById_WithExistingId_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 49
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Search_WithAuth_ShouldReturn200 [4 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Search_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 39
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetAll_WithAuth_ShouldReturn200 [3 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.RamsControllerTests.GetAll_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\RamsControllerTests.cs:line 38
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetMainBoards_WithAuth_ShouldReturn200 [4 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetMainBoards_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 59
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.GetById_WithNonExistingId_ShouldReturn404 [30 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.NotFound {value: 404}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.GetById_WithNonExistingId_ShouldReturn404() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 168
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Create_WithValidData_ShouldReturn201 [1 ms]
+  Error Message:
+   System.InvalidOperationException : No service for type 'PcInventory.Infrastructure.Interceptors.AuditSaveChangesInterceptor' has been registered.
+  Stack Trace:
+     at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Infrastructure.DependencyInjection.InfrastructureServiceCollectionExtensions.<>c__DisplayClass0_0.<AddInfrastructure>b__0(IServiceProvider sp, DbContextOptionsBuilder options) in C:\code\itest\src\PcInventory.Infrastructure\DependencyInjection\InfrastructureServiceCollectionExtensions.cs:line 36
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.DbContextOptionsConfiguration`1.Configure(IServiceProvider serviceProvider, DbContextOptionsBuilder optionsBuilder)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PcInventory.Tests.Integration.Controllers.ComputersControllerTests.Create_WithValidData_ShouldReturn201() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\ComputersControllerTests.cs:line 51
+--- End of stack trace from previous location ---
+  Failed PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetGpus_WithAuth_ShouldReturn200 [4 ms]
+  Error Message:
+   Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.BadRequest {value: 400}.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)
+   at PcInventory.Tests.Integration.Controllers.LookupsControllerTests.GetGpus_WithAuth_ShouldReturn200() in C:\code\itest\src\PcInventory.Tests\Integration\Controllers\LookupsControllerTests.cs:line 33
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:    26, Passed:   118, Skipped:     0, Total:   144, Duration: 563 ms - PcInventory.Tests.dll (net10.0)
